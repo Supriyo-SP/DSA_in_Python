@@ -44,3 +44,4 @@ htmlcov/
 Thumbs.db
 
 test.py
+auto_commit_dsa.py
